@@ -5,9 +5,9 @@ I turn messy spreadsheets, order logs, and program records into clear reports, l
 
 ## Featured Work
 
-- **[Customer Retention Risk Analysis & Dashboard](https://github.com/jimmymuteh/Analysis-and-Visualization)** ([Live App](https://analysis-and-visualization-7z26yjksgnh3n5noivqxxb.streamlit.app/)) — Analyzed wholesale order data to flag 11 of 29 at-risk accounts (KES 1.38M in exposed revenue), paired with a live Streamlit dashboard and an Excel retention call list.
-- **[Rwang'ondu Academic Pathway Dashboard](https://github.com/jimmymuteh/Academic-Pathway-Dashboard)** ([Live App](https://rwangonduapppy-kqd68vravdgg4zhpjv5oy6.streamlit.app/)) — Interactive Streamlit dashboard built to help educators review learner performance trends and pathway readiness across large cohorts without digging through raw sheets.
-- **[School Food Program Outcome Report](https://github.com/jimmymuteh/NGO-Nutrition-html-report)** ([Live Report](https://jimmymuteh.github.io/NGO-Nutrition-html-report/)) — Six-month multi-county nutrition and attendance briefing published on GitHub Pages to highlight county recovery differences and support follow-up planning.
+- **[Customer Retention Risk Analysis & Dashboard](https://github.com/jimmymuteh/Analysis-and-Visualization)** ([Live App](https://analysis-and-visualization-7z26yjksgnh3n5noivqxxb.streamlit.app/)) - Analyzed wholesale order data to flag 11 of 29 at-risk accounts (KES 1.38M in exposed revenue), paired with a live Streamlit dashboard and an Excel retention call list.
+- **[Rwang'ondu Academic Pathway Dashboard](https://github.com/jimmymuteh/Academic-Pathway-Dashboard)** ([Live App](https://rwangonduapppy-kqd68vravdgg4zhpjv5oy6.streamlit.app/)) - Interactive Streamlit dashboard built to help educators review learner performance trends and pathway readiness across large cohorts without digging through raw sheets.
+- **[School Food Program Outcome Report](https://github.com/jimmymuteh/NGO-Nutrition-html-report)** ([Live Report](https://jimmymuteh.github.io/NGO-Nutrition-html-report/)) - Six-month multi-county nutrition and attendance briefing published on GitHub Pages to highlight county recovery differences and support follow-up planning.
 
 ## How I Work
 
