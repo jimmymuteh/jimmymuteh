@@ -1,7 +1,7 @@
 # Jimmy Muteh
 **Data Analyst · Python, Pandas, Streamlit, Excel & SQL · Nairobi, Kenya**
 
-I turn messy spreadsheets, order logs, and program records into clear reports, live dashboards, and practical next steps that teams can actually act on. Open to remote data analyst roles and project-based analytics work.
+I turn messy spreadsheets, order logs, and program records into clear reports, live dashboards, and practical next steps that teams can actually act on. Open to data analyst roles and project-based analytics work.
 
 ## Featured Work
 
